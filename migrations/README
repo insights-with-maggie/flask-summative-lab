@@ -1,0 +1,24 @@
+# Flask Notes API
+
+## Project Description
+
+A secure Flask REST API backend with JWT authentication where users can manage their personal notes.
+
+Users can:
+
+- Sign up
+- Log in
+- Stay authenticated using JWT
+- Create notes
+- View only their notes
+- Update notes
+- Delete notes
+- Use paginated note results
+
+---
+
+## Installation
+
+```bash
+pipenv install
+pipenv shell
